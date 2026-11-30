@@ -89,42 +89,100 @@ CSCN8000-Assignment_2/
 ├── data/
 │   └── housing.csv
 │
-├── notebooks/
-│   └── Zeynep_Ozdemir_Assignment_2.ipynb
+├── notebook/
+│   ├── Zeynep_Ozdemir_Assignment_2.ipynb
+│   └── Zeynep_Ozdemir_Assignment_2.html
 │
 ├── outputs/
 │   └── test_predictions.csv
 │
+├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
 ### Project Files
 
 - `data/housing.csv`: Boston Housing dataset.
-- `notebooks/`: Jupyter Notebook containing the code, explanations, 
-  visualizations, and results.
+- `notebook/`: Jupyter Notebook containing the code, explanations, 
+  visualizations, results, and HTML version.
 - `outputs/test_predictions.csv`: Actual and predicted house values 
   from all seven models.
+- `requirements.txt`: Required Python libraries and dependencies.
+- `.gitignore`: Excludes unnecessary files and folders from GitHub.
 - `README.md`: Project overview and instructions.
 
 ### How to Run
 
-1. Download or clone this repository.
+#### Step 1: Download or Clone the Repository
 
-2. Install the required libraries:
+Download or clone this repository and open the main project 
+folder in Visual Studio Code.
 
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn xgboost
-   ```
+Make sure Python is installed on your computer.
 
-3. Make sure the dataset is available in the data folder.
+#### Step 2: Create a Virtual Environment
 
-4. Open the Jupyter Notebook from the notebooks folder.
+Create a virtual environment to keep the project dependencies 
+separate from other Python projects.
 
-5. Run all cells in order.
+```bash
+python -m venv .venv
+```
 
-6. The test predictions will be automatically saved in the 
-   outputs folder.
+#### Step 3: Activate the Virtual Environment
+
+For Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+For macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+#### Step 4: Install Dependencies
+
+Install all required libraries using the requirements.txt file.
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+#### Step 5: Run the Jupyter Notebook
+
+1. Make sure the dataset is available in the `data` folder.
+2. Open `Zeynep_Ozdemir_Assignment_2.ipynb` from the `notebook` folder.
+3. Select `.venv` as the Python kernel.
+4. Run all cells in order.
+5. The test predictions will be saved in the `outputs` folder.
+
+#### Step 6: Export the Notebook as HTML
+
+Make sure nbconvert is installed.
+
+```bash
+python -m pip install nbconvert
+```
+
+Run the following command from the main project folder:
+
+```bash
+jupyter nbconvert --to html "notebook/Zeynep_Ozdemir_Assignment_2.ipynb"
+```
+
+The HTML file will be saved in the `notebook` folder.
+
+#### Step 7: Deactivate the Virtual Environment
+
+After completing the project, deactivate the virtual environment.
+
+```bash
+deactivate
+```
 
 ### Conclusion
 
